@@ -5,7 +5,7 @@
   "samples": [
     {
       "file": "assets/examples/sample-05.png",
-      "sha256": "eb8b4f3dca00654cff48f91ae23ce93c2115ba55d37ef33fe9ea7b907815e60c",
+      "sha256": "331b220fbacc0929b0ffc2e570604f017014fc4eaac762f081271a8741e7bf06",
       "width": 1536,
       "height": 864,
       "mode": "left-right",
@@ -14,7 +14,7 @@
     },
     {
       "file": "assets/examples/sample-06.png",
-      "sha256": "4bc76a13071637e101a7a24e77543d5929ca8a8a527582a95a812ac38e66aadf",
+      "sha256": "9cd18e59900f93be97920b1fedae8aaf52685f5216b878cad5ea042f5dabeb1f",
       "width": 1536,
       "height": 864,
       "mode": "left-right",
@@ -23,7 +23,7 @@
     },
     {
       "file": "assets/examples/sample-07.png",
-      "sha256": "36aa656deadbe671642d9d3ad6a0ee2216906dae41a5a6d7139c081da8e3de7a",
+      "sha256": "9faf9dbf03ba18f4a29bf3c957c539ef84ef2886090599ac1e8558a534dfa19b",
       "width": 1536,
       "height": 864,
       "mode": "left-right",
@@ -32,7 +32,7 @@
     },
     {
       "file": "assets/examples/sample-08.png",
-      "sha256": "7ca32753ef434e8c9fde6a94c71b4174e0d1a50ed257ac7d04e3abce0306b6a8",
+      "sha256": "add319b88bbcf6a17a8025613cb9b98e7e186069781fd3d679494dbfa71c8e82",
       "width": 1536,
       "height": 864,
       "mode": "left-right",
@@ -41,7 +41,7 @@
     },
     {
       "file": "assets/examples/sample-09.png",
-      "sha256": "9d3f0bbf139108e7e20dc6811c7ce8ffa2d374c67db3233111077f8eaae52811",
+      "sha256": "01741b6e2217e0a82998fb7fabbb981914415e650c7915a23b87273c1bed4e36",
       "width": 1152,
       "height": 1536,
       "mode": "top-bottom",
@@ -50,7 +50,7 @@
     },
     {
       "file": "assets/examples/sample-10.png",
-      "sha256": "efa21f88f7b927edbc41fc852b0f2401022fa23fbe52e6b9d61ae0292a042bb1",
+      "sha256": "d61fc44eac5956fc8be0cde183ce9fe72373b98c5f3ea1caf34723f118df1c26",
       "width": 1152,
       "height": 1536,
       "mode": "top-bottom",
@@ -59,7 +59,7 @@
     },
     {
       "file": "assets/examples/sample-11.png",
-      "sha256": "e1214d8c8c34091ab700094f44511d71f9c1564a89c2d0763544f5bb23de17b1",
+      "sha256": "8232f5da51b362691b6e62c0b07a2feca912d651915824c9e032cb32081264e2",
       "width": 1152,
       "height": 1536,
       "mode": "top-bottom",
@@ -68,7 +68,7 @@
     },
     {
       "file": "assets/examples/sample-12.png",
-      "sha256": "ded9419c43f6a3a5c6b04825e4277592e8a2a74119a70a9491d20d001f3a691a",
+      "sha256": "2805aca4600c70cdac1716399fa18a5b11e53cb472a3ca064019cd979540a6aa",
       "width": 1152,
       "height": 1536,
       "mode": "top-bottom",
