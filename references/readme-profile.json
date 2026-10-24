@@ -1,0 +1,119 @@
+{
+  "skill_description": "XXD Panel 228｜Artist-Made Paper Object: remakes a photo's subject as a small handmade paper object of the kind found in an independent bookshop or design-museum shop — naive hand drawing, cut-paper colour blocks, rough simple geometry and a few lines, shown front-on, standing alone or gently held by a hand for scale — in matte paper with risograph or screen-print grain, slight misregistration and uneven cut edges, two or three bold spot colours drawn from the photo (such as vermilion, cobalt, grass green, bright yellow, coral) on cream-white paper, soft bright light with only a faint contact shadow, and small, slightly wonky hand-printed words that are part of the object. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-228 or asks for handmade paper craft, risograph zine objects or naive cut-paper art from a photo.",
+  "short_description": "独立纸艺对象：把照片重做成一件稚拙剪纸、少量专色的作者手作纸品",
+  "zh-CN": {
+    "name": "独立纸艺对象",
+    "tagline": "把照片重做成一件独立书店里能见到的手作纸品：稚拙剪纸、少量专色。",
+    "look": "照片主体被重做成一件小小的作者手作纸品：稚拙的手绘、剪纸色块、粗简几何形和几条线，正面或近正面朝向观者，可以独立悬着，也可以被一只手轻轻托住或捏住，手只用来交代大小。看得见哑光纸、Risograph 或丝网的颗粒、轻微套色偏移和剪得不齐的边。颜色只有两三种从照片里取的鲜明专色，如朱红、钴蓝、草绿、明黄、珊瑚粉，铺在奶油白纸上，光线明亮柔和，只有很轻的接触阴影。文字像直接画、印或剪贴在纸上，小而稚拙，字距不齐，可以倾斜或绕成弧形。",
+    "traits": [
+      "手作纸品",
+      "稚拙手绘",
+      "剪纸色块",
+      "Risograph",
+      "2–3 种专色",
+      "可选托手"
+    ],
+    "good": [
+      "形状简单、有个性的主体：一只鸟、一个水果、一个杯子、一只狗",
+      "有一个有趣细节的日常照片：窗台上的猫、街角的邮筒、一盆仙人掌",
+      "想做独立文创、zine 封面、明信片或小型展览图像的照片"
+    ],
+    "poor": [
+      "需要写实还原的照片：证件照、商品图、精细建筑",
+      "人多景杂、必须完整呈现的大场景",
+      "想要光滑矢量、3D 塑料感或商业包装效果的需求"
+    ]
+  },
+  "en": {
+    "name": "Artist-Made Paper Object",
+    "tagline": "Remakes a photo as a handmade indie paper object: naive cut paper and a few spot colours.",
+    "look": "Your subject is remade as a small handmade paper piece: naive drawing, cut-paper colour blocks, rough simple geometry and a few lines, facing you front-on. It can float on its own or be gently held or pinched by a hand that is there only to show its size. You can see matte paper, risograph or screen-print grain, slight misregistration and unevenly cut edges. There are only two or three bold spot colours taken from the photo, such as vermilion, cobalt, grass green, bright yellow or coral, on cream-white paper, in bright soft light with just a faint contact shadow. Text looks drawn, printed or pasted straight onto the paper: small, naive, unevenly spaced, sometimes tilted or curved.",
+    "traits": [
+      "Handmade paper piece",
+      "Naive drawing",
+      "Cut-paper colour blocks",
+      "Risograph",
+      "Two or three spot colours",
+      "Optional hand"
+    ],
+    "good": [
+      "Simple subjects with character: a bird, a piece of fruit, a mug, a dog",
+      "Everyday photos with one fun detail: a cat on a windowsill, a postbox on a corner, a potted cactus",
+      "Photos you want as indie merchandise, a zine cover, a postcard or a small exhibition image"
+    ],
+    "poor": [
+      "Photos that need realistic reproduction: ID photos, product shots, detailed architecture",
+      "Busy wide scenes with many people that must be shown in full",
+      "Requests for smooth vector art, plastic 3D or commercial packaging"
+    ]
+  },
+  "ja": {
+    "name": "作家の手作り紙オブジェ",
+    "tagline": "写真を、独立系書店で見かけるような手作りの紙ものに作り直します。素朴な切り紙と少しの特色。",
+    "look": "主役を小さな作家物の紙作品に作り直します。素朴な手描き、切り紙の色面、ざっくりした幾何形と数本の線で、正面かほぼ正面を向いています。ひとりで浮かんでいても、手にそっと持たれたりつままれたりしていてもよく、手は大きさを示すためだけのものです。マットな紙、リソグラフやシルクスクリーンの粒子、わずかな版ずれ、不ぞろいな切り口が見えます。色は写真から取った鮮やかな特色二〜三色だけで、朱色、コバルトブルー、草色、明るい黄、コーラルなどを生成りの白い紙に置き、光は明るく柔らかく、接地のごく淡い影だけがあります。文字は紙に直接描いた、刷った、貼ったように見え、小さく素朴で字間はふぞろい、傾いたり弧を描いたりします。",
+    "traits": [
+      "手作りの紙もの",
+      "素朴な手描き",
+      "切り紙の色面",
+      "リソグラフ",
+      "特色二〜三色",
+      "手を添えても"
+    ],
+    "good": [
+      "形がシンプルで個性のある主役：鳥、果物、マグカップ、犬",
+      "ひとつ面白い細部がある日常写真：窓辺の猫、街角のポスト、サボテンの鉢",
+      "インディーのグッズ、ZINEの表紙、ポストカード、小さな展示の画像にしたい写真"
+    ],
+    "poor": [
+      "写実的な再現が必要な写真：証明写真、商品写真、精密な建築",
+      "人が多くごちゃごちゃした、全体を見せたい広い場面",
+      "なめらかなベクター、プラスチック調の3D、商業パッケージのような仕上がりを求める場合"
+    ]
+  },
+  "ko": {
+    "name": "작가가 만든 종이 오브제",
+    "tagline": "사진을 독립 서점에서 볼 법한 손수 만든 종이 작품으로 다시 만듭니다. 서툰 종이 오리기와 몇 가지 별색.",
+    "look": "주인공을 작은 작가 수제 종이 작품으로 다시 만듭니다. 서툰 손그림, 오려 붙인 색면, 투박한 기하 도형과 선 몇 개로 이루어지며 정면이나 거의 정면을 향합니다. 혼자 떠 있어도 되고, 크기를 보여 주는 역할만 하는 손이 살며시 받치거나 집고 있어도 됩니다. 무광 종이, 리소그래프나 실크스크린의 입자, 살짝 어긋난 판, 고르지 않게 잘린 가장자리가 보입니다. 색은 사진에서 가져온 선명한 별색 두세 가지뿐으로 주홍, 코발트 블루, 풀색, 밝은 노랑, 산호색 등을 크림색 종이 위에 쓰고, 빛은 밝고 부드러우며 바닥에 닿는 아주 옅은 그림자만 있습니다. 글자는 종이에 바로 그리거나 찍거나 붙인 것처럼 작고 서툴며, 자간이 고르지 않고 기울거나 둥글게 휘기도 합니다.",
+    "traits": [
+      "손으로 만든 종이 작품",
+      "서툰 손그림",
+      "오려 붙인 색면",
+      "리소그래프",
+      "별색 두세 가지",
+      "손을 곁들여도"
+    ],
+    "good": [
+      "형태가 단순하고 개성 있는 주인공: 새, 과일, 머그잔, 강아지",
+      "재미있는 세부가 하나 있는 일상 사진: 창가의 고양이, 길모퉁이 우체통, 선인장 화분",
+      "독립 굿즈, 진 표지, 엽서, 작은 전시 이미지로 쓰고 싶은 사진"
+    ],
+    "poor": [
+      "사실적인 재현이 필요한 사진: 증명사진, 제품 사진, 정밀한 건축",
+      "사람이 많고 복잡한, 전체를 다 보여야 하는 넓은 장면",
+      "매끈한 벡터, 플라스틱 같은 3D, 상업 포장 같은 결과를 원하는 경우"
+    ]
+  },
+  "ar": {
+    "name": "غرض ورقي من صنع فنان",
+    "tagline": "يعيد صنع الصورة قطعةً ورقية يدوية كالتي تجدها في مكتبة مستقلة: قصّ ورق عفوي وبضعة ألوان موضعية.",
+    "look": "يُعاد صنع العنصر الرئيسي قطعةً ورقية صغيرة من صنع اليد: رسم عفوي، وكتل لونية من الورق المقصوص، وهندسة بسيطة خشنة، وبضعة خطوط، مواجهة لك من الأمام. قد تطفو وحدها، أو تمسكها يد برفق لا دور لها إلا إظهار الحجم. يظهر الورق غير اللامع وحبيبات الريزوغراف أو الطباعة الحريرية وانزياح خفيف في الألوان وحواف مقصوصة بغير انتظام. لا يوجد إلا لونان أو ثلاثة ألوان موضعية جريئة من الصورة، مثل القرمزي والكوبالتي والأخضر العشبي والأصفر الساطع والمرجاني، على ورق أبيض كريمي، في ضوء ساطع ناعم مع ظل تلامس خفيف جداً. ويبدو النص مرسوماً أو مطبوعاً أو ملصقاً على الورق مباشرة: صغير عفوي متفاوت التباعد، مائل أحياناً أو مقوّس.",
+    "traits": [
+      "قطعة ورقية يدوية",
+      "رسم عفوي",
+      "كتل ورق مقصوص",
+      "ريزوغراف",
+      "لونان أو ثلاثة ألوان موضعية",
+      "يد اختيارية"
+    ],
+    "good": [
+      "عناصر بسيطة ذات شخصية: طائر، ثمرة فاكهة، كوب، كلب",
+      "صور يومية فيها تفصيل طريف واحد: قطة على حافة نافذة، صندوق بريد عند ناصية، صبّارة في أصيص",
+      "صور تريدها منتجاً مستقلاً أو غلاف زين أو بطاقة بريدية أو صورة لمعرض صغير"
+    ],
+    "poor": [
+      "صور تحتاج إلى نقل واقعي: صور الهوية، صور المنتجات، العمارة الدقيقة",
+      "مشاهد واسعة مزدحمة بالناس يجب عرضها كاملة",
+      "طلب رسوم متجهية ناعمة أو مظهر بلاستيكي ثلاثي الأبعاد أو تغليف تجاري"
+    ]
+  }
+}
