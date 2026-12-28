@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 228｜Artist-Made Paper Object: remakes a photo's subject as a small handmade paper object of the kind found in an independent bookshop or design-museum shop — naive hand drawing, cut-paper colour blocks, rough simple geometry and a few lines, shown front-on, standing alone or gently held by a hand for scale — in matte paper with risograph or screen-print grain, slight misregistration and uneven cut edges, two or three bold spot colours drawn from the photo (such as vermilion, cobalt, grass green, bright yellow, coral) on cream-white paper, soft bright light with only a faint contact shadow, and small, slightly wonky hand-printed words that are part of the object. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-228 or asks for handmade paper craft, risograph zine objects or naive cut-paper art from a photo.",
-  "short_description": "独立纸艺对象：把照片重做成一件稚拙剪纸、少量专色的作者手作纸品",
+  "short_description": "毛边小物件·剪纸拼贴·市集小版画：把照片重做成一件稚拙剪纸、少量专色的作者手作纸品",
   "zh-CN": {
-    "name": "独立纸艺对象",
+    "name": "毛边小物件·剪纸拼贴·市集小版画",
+    "old_name": "独立纸艺对象",
+    "open": "哑光彩纸绕着轮廓剪下来，边上还带着细小的纤维。随手拍的物件，就这样拼成了手工纸品。",
+    "points": [
+      {
+        "title": "歪字短线打破正中对称",
+        "text": "冰淇淋那张，「ICE CREAM」歪着往上翘，写在脆筒左边。上面那颗球右侧有三道向外放射的黄短线。一左一右错开高度，直立的甜筒就不呆板，版面有了轻快节奏。",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "指尖捏起整张咖啡桌",
+        "text": "咖啡桌那张，真手和整张圆木桌搭在了一起。指尖捏住左下方弧形桌沿，法压壶和红辣椒都跟着悬空了。就靠这一捏，沉重的咖啡桌连同桌上的东西显得很轻，成了薄薄一片纸。",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "纸品可以独立悬着，也能让一只手自然入画轻托或轻捏。手只带出尺度和触觉感，不抢主体。配色从原图挑两三种有生命力的颜色，印在哑光纸上，叠层就清楚了。",
+    "trick_prompt": "哑光奶油白纸底，主体做成剪纸拼贴纸品，留剪刀毛边和轻微套色偏移，取原图两三种有生命力的颜色，可独立悬置或由手轻托，手工小字自由排布或穿插。",
+    "when": "拍轮廓清楚的日常物件时拿来用：一盆绿植、一杯咖啡、一只甜筒，或者一辆单车。",
     "tagline": "把照片重做成一件独立书店里能见到的手作纸品：稚拙剪纸、少量专色。",
     "look": "照片主体被重做成一件小小的作者手作纸品：稚拙的手绘、剪纸色块、粗简几何形和几条线，正面或近正面朝向观者，可以独立悬着，也可以被一只手轻轻托住或捏住，手只用来交代大小。看得见哑光纸、Risograph 或丝网的颗粒、轻微套色偏移和剪得不齐的边。颜色只有两三种从照片里取的鲜明专色，如朱红、钴蓝、草绿、明黄、珊瑚粉，铺在奶油白纸上，光线明亮柔和，只有很轻的接触阴影。文字像直接画、印或剪贴在纸上，小而稚拙，字距不齐，可以倾斜或绕成弧形。",
     "traits": [
