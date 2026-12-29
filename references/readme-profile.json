@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 228｜Artist-Made Paper Object: remakes a photo's subject as a small handmade paper object of the kind found in an independent bookshop or design-museum shop — naive hand drawing, cut-paper colour blocks, rough simple geometry and a few lines, shown front-on, standing alone or gently held by a hand for scale — in matte paper with risograph or screen-print grain, slight misregistration and uneven cut edges, two or three bold spot colours drawn from the photo (such as vermilion, cobalt, grass green, bright yellow, coral) on cream-white paper, soft bright light with only a faint contact shadow, and small, slightly wonky hand-printed words that are part of the object. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-228 or asks for handmade paper craft, risograph zine objects or naive cut-paper art from a photo.",
+  "skill_description": "XXD Panel 228｜Fuzzy-Edged Objects · Cut-Paper Collage · Market Mini Prints: remakes a photo's subject as a small handmade paper object of the kind found in an independent bookshop or design-museum shop — naive hand drawing, cut-paper colour blocks, rough simple geometry and a few lines, shown front-on, standing alone or gently held by a hand for scale — in matte paper with risograph or screen-print grain, slight misregistration and uneven cut edges, two or three bold spot colours drawn from the photo (such as vermilion, cobalt, grass green, bright yellow, coral) on cream-white paper, soft bright light with only a faint contact shadow, and small, slightly wonky hand-printed words that are part of the object. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-228 or asks for handmade paper craft, risograph zine objects or naive cut-paper art from a photo.",
   "short_description": "毛边小物件·剪纸拼贴·市集小版画：把照片重做成一件稚拙剪纸、少量专色的作者手作纸品",
   "zh-CN": {
     "name": "毛边小物件·剪纸拼贴·市集小版画",
@@ -42,7 +42,24 @@
     ]
   },
   "en": {
-    "name": "Artist-Made Paper Object",
+    "name": "Fuzzy-Edged Objects · Cut-Paper Collage · Market Mini Prints",
+    "old_name": "Artist-Made Paper Object",
+    "open": "Matte coloured paper is cut around each outline, with tiny fibres still showing along the edges. Everyday objects from casual snapshots are pieced together into handmade paper goods.",
+    "points": [
+      {
+        "title": "Crooked lettering breaks the symmetry",
+        "text": "In the ice cream image, “ICE CREAM” tilts up to the left of the waffle cone. Three short yellow lines sit to the right of the top scoop. The lettering and lines sit at different heights on either side, keeping the upright cone from looking stiff and giving the layout a breezy rhythm.",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "Fingertips lift the whole coffee table",
+        "text": "In the coffee table image, a real hand meets the whole round wooden table. Fingertips pinch the curved edge at the lower left, and the French press and the potted red pepper plant seem to float along with the table. That little pinch makes the heavy table and everything on it feel light, like a thin sheet of paper.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "Paper goods can float on their own, or a hand can enter naturally to support or lightly pinch them. The hand gives a sense of scale and touch without taking focus from the subject. Pick two or three lively colours from the original photo and print them on matte paper to make the layers read clearly.",
+    "trick_prompt": "Matte cream-white paper background, main subject made as a cut-paper collage, with fuzzy scissor-cut edges and slight colour misregistration, two or three lively colours from the original photo, floating on its own or lightly supported by a hand, small handmade lettering freely arranged or woven through the image.",
+    "when": "Use this for everyday objects with clear outlines: a potted plant, a cup of coffee, an ice cream cone, or a bicycle.",
     "tagline": "Remakes a photo as a handmade indie paper object: naive cut paper and a few spot colours.",
     "look": "Your subject is remade as a small handmade paper piece: naive drawing, cut-paper colour blocks, rough simple geometry and a few lines, facing you front-on. It can float on its own or be gently held or pinched by a hand that is there only to show its size. You can see matte paper, risograph or screen-print grain, slight misregistration and unevenly cut edges. There are only two or three bold spot colours taken from the photo, such as vermilion, cobalt, grass green, bright yellow or coral, on cream-white paper, in bright soft light with just a faint contact shadow. Text looks drawn, printed or pasted straight onto the paper: small, naive, unevenly spaced, sometimes tilted or curved.",
     "traits": [
@@ -65,16 +82,33 @@
     ]
   },
   "ja": {
-    "name": "作家の手作り紙オブジェ",
-    "tagline": "写真を、独立系書店で見かけるような手作りの紙ものに作り直します。素朴な切り紙と少しの特色。",
+    "name": "毛羽立つ紙もの・切り紙コラージュ・マルシェのミニ版画",
+    "old_name": "作家の手作り紙オブジェ",
+    "open": "つや消しの色紙を輪郭に沿って切り抜き、縁には細かな繊維が残っています。何気なく撮った小物が、手作りの紙ものに生まれ変わります。",
+    "points": [
+      {
+        "title": "傾いた文字と短い線で左右対称を崩す",
+        "text": "アイスクリームの絵では、「ICE CREAM」が左側で斜めに跳ね上がっています。上のアイスの右側には、外へ放射する黄色い短い線が3本あります。左右で高さをずらすことで、まっすぐ立つコーンが固く見えず、画面に軽やかなリズムが生まれています。",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "指先でコーヒーテーブルごとつまむ",
+        "text": "コーヒーテーブルの絵では、本物の手が、丸い木のテーブルをまるごと持っています。指先で左下の弧を描くテーブルの縁をつまみ、フレンチプレスと赤い唐辛子の鉢も一緒に宙に浮かせています。このつまみ方ひとつで、重そうなテーブルと上のものが軽く見え、薄い紙のように見えます。",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "紙ものは単独で宙に浮かせても、手を自然に画面へ入れてそっと支えたりつまんだりしてもかまいません。手は大きさと触れた感じを伝えるだけにして、主役より目立たないようにします。元の写真から生き生きした色を2、3色選び、つや消しの紙に重ねて印刷すると、層がはっきり見えます。",
+    "trick_prompt": "つや消しの生成り色の紙を背景に、主役を切り紙コラージュの紙ものにする。切り口に細かな毛羽立ちと、わずかな版ズレを残す。元の写真から生き生きした色を2、3色選ぶ。単独で宙に浮かせるか、手でそっと支える。手作りの小さな文字を自由に配置するか、画面に織り交ぜる。",
+    "when": "輪郭のはっきりした日用品を撮るときに使えます。鉢植え、コーヒーカップ、アイスクリームのコーン、自転車などです。",
+    "tagline": "写真を、独立系書店で見かけるような手作りの紙ものに仕立てます。素朴な切り紙と少量の特色を使います。",
     "look": "主役を小さな作家物の紙作品に作り直します。素朴な手描き、切り紙の色面、ざっくりした幾何形と数本の線で、正面かほぼ正面を向いています。ひとりで浮かんでいても、手にそっと持たれたりつままれたりしていてもよく、手は大きさを示すためだけのものです。マットな紙、リソグラフやシルクスクリーンの粒子、わずかな版ずれ、不ぞろいな切り口が見えます。色は写真から取った鮮やかな特色二〜三色だけで、朱色、コバルトブルー、草色、明るい黄、コーラルなどを生成りの白い紙に置き、光は明るく柔らかく、接地のごく淡い影だけがあります。文字は紙に直接描いた、刷った、貼ったように見え、小さく素朴で字間はふぞろい、傾いたり弧を描いたりします。",
     "traits": [
       "手作りの紙もの",
       "素朴な手描き",
       "切り紙の色面",
       "リソグラフ",
-      "特色二〜三色",
-      "手を添えても"
+      "2〜3種類の特色",
+      "手で支える構図も可"
     ],
     "good": [
       "形がシンプルで個性のある主役：鳥、果物、マグカップ、犬",
@@ -88,16 +122,33 @@
     ]
   },
   "ko": {
-    "name": "작가가 만든 종이 오브제",
-    "tagline": "사진을 독립 서점에서 볼 법한 손수 만든 종이 작품으로 다시 만듭니다. 서툰 종이 오리기와 몇 가지 별색.",
+    "name": "보풀 가장자리 소품 · 종이 오리기 콜라주 · 장터 소판화",
+    "old_name": "작가가 만든 종이 오브제",
+    "open": "무광 색지를 윤곽에 맞춰 오려 내면 가장자리에 가느다란 섬유가 남아요. 무심코 찍은 물건 사진이 이렇게 손으로 만든 종이 작품으로 완성돼요.",
+    "points": [
+      {
+        "title": "비스듬한 글자와 짧은 선이 깬 대칭",
+        "text": "아이스크림 그림에서는 'ICE CREAM'이 비스듬히 위로 올라가며 와플콘 왼쪽에 놓여 있어요. 위쪽 분홍색 아이스크림 한 스쿱 오른쪽에는 바깥으로 뻗는 노란 짧은 선 세 개가 있어요. 좌우 요소의 높이를 어긋나게 놓으니 곧게 선 콘이 딱딱해 보이지 않고, 화면에 경쾌한 리듬이 생겨요.",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "손끝으로 집어 올린 커피 테이블",
+        "text": "커피 테이블 그림에서는 진짜 손과 둥근 나무 테이블이 한 그림에서 만나요. 손끝이 왼쪽 아래의 둥근 테이블 가장자리를 집고, 프렌치 프레스와 빨간 고추 화분도 함께 공중에 떠 있어요. 이렇게 살짝 집어 올린 덕분에 묵직한 커피 테이블과 그 위의 물건들이 가벼워 보여 얇은 종이 한 장처럼 느껴져요.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "종이 작품은 혼자 공중에 떠 있게 할 수도 있고, 손이 자연스럽게 그림 안에 들어와 살짝 받치거나 집을 수도 있어요. 손은 물건의 크기와 촉감만 전하고 주인공을 가리지 않아요. 원본 사진에서 생기 있는 색 두세 가지를 골라 무광 종이에 인쇄하면 겹친 층이 또렷해져요.",
+    "trick_prompt": "무광 크림색 흰 종이 바탕, 주인공을 종이 오리기 콜라주 종이 작품으로 표현, 가위로 오린 보풀 가장자리와 약간 어긋난 색판, 원본 사진에서 생기 있는 색 두세 가지 선택, 홀로 공중에 띄우거나 손으로 살짝 받치기, 손글씨 느낌의 작은 글씨를 자유롭게 배치하거나 그림 사이에 끼워 넣기",
+    "when": "윤곽이 또렷한 일상 물건을 찍을 때 써 보세요. 화분 하나, 커피 한 잔, 아이스크림 콘 하나, 자전거 한 대 같은 것들이 잘 어울려요.",
+    "tagline": "사진을 독립 서점에서 볼 법한 손수 만든 종이 작품으로 바꿔요. 서툴고 투박한 종이 오리기에 별색 몇 가지를 더해요.",
     "look": "주인공을 작은 작가 수제 종이 작품으로 다시 만듭니다. 서툰 손그림, 오려 붙인 색면, 투박한 기하 도형과 선 몇 개로 이루어지며 정면이나 거의 정면을 향합니다. 혼자 떠 있어도 되고, 크기를 보여 주는 역할만 하는 손이 살며시 받치거나 집고 있어도 됩니다. 무광 종이, 리소그래프나 실크스크린의 입자, 살짝 어긋난 판, 고르지 않게 잘린 가장자리가 보입니다. 색은 사진에서 가져온 선명한 별색 두세 가지뿐으로 주홍, 코발트 블루, 풀색, 밝은 노랑, 산호색 등을 크림색 종이 위에 쓰고, 빛은 밝고 부드러우며 바닥에 닿는 아주 옅은 그림자만 있습니다. 글자는 종이에 바로 그리거나 찍거나 붙인 것처럼 작고 서툴며, 자간이 고르지 않고 기울거나 둥글게 휘기도 합니다.",
     "traits": [
-      "손으로 만든 종이 작품",
+      "손수 만든 종이 작품",
       "서툰 손그림",
-      "오려 붙인 색면",
-      "리소그래프",
-      "별색 두세 가지",
-      "손을 곁들여도"
+      "종이를 오려 만든 색면",
+      "리소그래프 인쇄",
+      "별색 2~3가지",
+      "손으로 받치는 연출도 가능"
     ],
     "good": [
       "형태가 단순하고 개성 있는 주인공: 새, 과일, 머그잔, 강아지",
@@ -111,16 +162,33 @@
     ]
   },
   "ar": {
-    "name": "غرض ورقي من صنع فنان",
-    "tagline": "يعيد صنع الصورة قطعةً ورقية يدوية كالتي تجدها في مكتبة مستقلة: قصّ ورق عفوي وبضعة ألوان موضعية.",
+    "name": "أشياء صغيرة خشنة الحواف · كولاج ورق مقصوص · مطبوعات السوق",
+    "old_name": "غرض ورقي من صنع فنان",
+    "open": "تُقصّ أوراق ملوّنة مطفأة حول محيط الأشكال، وتبقى على حوافها ألياف دقيقة. هكذا تتحوّل أشياء صُوّرت بلا تكلّف إلى قطع ورقية مصنوعة يدوياً.",
+    "points": [
+      {
+        "title": "حروف مائلة وخطوط قصيرة تكسر التناظر",
+        "text": "في صورة المثلّجات، ترتفع عبارة «ICE CREAM» مائلةً إلى أعلى، على يسار قرن البسكويت. وعلى يمين كرة المثلّجات العليا ثلاثة خطوط صفراء قصيرة تشعّ إلى الخارج. ويمنح اختلاف ارتفاع العناصر على الجانبين قرن المثلّجات القائم إيقاعاً خفيفاً ويكسر جموده.",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "أطراف الأصابع ترفع مشهد طاولة القهوة",
+        "text": "في صورة طاولة القهوة، تلتقي يد حقيقية بالطاولة الخشبية المستديرة كاملةً. تمسك أطراف الأصابع بحافة الطاولة المنحنية أسفل اليسار، فيبدو إبريق الضغط الفرنسي وأصيص الفلفل الأحمر معلّقين معها. بهذه المسكة وحدها تبدو طاولة القهوة الثقيلة وما عليها خفيفةً، كأنها ورقة رقيقة.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "يمكن أن تطفو القطعة الورقية وحدها، أو أن تظهر يد في الصورة بصورة طبيعية لتسندها برفق أو تمسكها برفق. اليد توضح الحجم والإحساس بالملمس من دون أن تزاحم العنصر الرئيسي. اختر من الصورة الأصلية لونين أو ثلاثة ألوان نابضة بالحياة، واطبعها على ورق مطفأ لتظهر الطبقات بوضوح.",
+    "trick_prompt": "خلفية من ورق بلون أبيض كريمي مطفأ، والعنصر الرئيسي قطعة ورقية بأسلوب كولاج الورق المقصوص، مع حوافّ خشنة من أثر المقص وانزياح طفيف في تطابق الألوان. استخدم لونين أو ثلاثة ألوان نابضة بالحياة من الصورة الأصلية. يمكن أن تطفو القطعة وحدها أو تسندها يد برفق. وزّع كلمات صغيرة مكتوبة يدوياً بحرية أو أدخلها بين العناصر.",
+    "when": "يناسب صور الأشياء اليومية الواضحة المحيط: نبتة في أصيص، أو فنجان قهوة، أو مخروط مثلّجات، أو دراجة.",
+    "tagline": "يحوّل الصورة إلى قطعة ورقية يدوية تشبه ما تجده في مكتبة مستقلة: قصاصات ورقية ببساطة طفولية، وبضعة ألوان طباعة خاصة.",
     "look": "يُعاد صنع العنصر الرئيسي قطعةً ورقية صغيرة من صنع اليد: رسم عفوي، وكتل لونية من الورق المقصوص، وهندسة بسيطة خشنة، وبضعة خطوط، مواجهة لك من الأمام. قد تطفو وحدها، أو تمسكها يد برفق لا دور لها إلا إظهار الحجم. يظهر الورق غير اللامع وحبيبات الريزوغراف أو الطباعة الحريرية وانزياح خفيف في الألوان وحواف مقصوصة بغير انتظام. لا يوجد إلا لونان أو ثلاثة ألوان موضعية جريئة من الصورة، مثل القرمزي والكوبالتي والأخضر العشبي والأصفر الساطع والمرجاني، على ورق أبيض كريمي، في ضوء ساطع ناعم مع ظل تلامس خفيف جداً. ويبدو النص مرسوماً أو مطبوعاً أو ملصقاً على الورق مباشرة: صغير عفوي متفاوت التباعد، مائل أحياناً أو مقوّس.",
     "traits": [
-      "قطعة ورقية يدوية",
-      "رسم عفوي",
-      "كتل ورق مقصوص",
-      "ريزوغراف",
-      "لونان أو ثلاثة ألوان موضعية",
-      "يد اختيارية"
+      "قطعة ورقية",
+      "رسم ببساطة طفولية",
+      "كتل لونية من الورق المقصوص",
+      "طباعة ريزوغراف",
+      "لونان أو ثلاثة من ألوان الطباعة الخاصة",
+      "يد تسند القطعة عند الحاجة"
     ],
     "good": [
       "عناصر بسيطة ذات شخصية: طائر، ثمرة فاكهة، كوب، كلب",

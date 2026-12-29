@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 228｜Artist-Made Paper Object
+# XXD Panel 228｜Fuzzy-Edged Objects · Cut-Paper Collage · Market Mini Prints
 
 **Remakes a photo as a handmade indie paper object: naive cut paper and a few spot colours.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Matte coloured paper is cut around each outline, with tiny fibres still showing along the edges. Everyday objects from casual snapshots are pieced together into handmade paper goods.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-07.png" alt="Crooked lettering breaks the symmetry"><br><strong>Crooked lettering breaks the symmetry</strong><br>In the ice cream image, “ICE CREAM” tilts up to the left of the waffle cone. Three short yellow lines sit to the right of the top scoop. The lettering and lines sit at different heights on either side, keeping the upright cone from looking stiff and giving the layout a breezy rhythm.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-09.png" alt="Fingertips lift the whole coffee table"><br><strong>Fingertips lift the whole coffee table</strong><br>In the coffee table image, a real hand meets the whole round wooden table. Fingertips pinch the curved edge at the lower left, and the French press and the potted red pepper plant seem to float along with the table. That little pinch makes the heavy table and everything on it feel light, like a thin sheet of paper.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Paper goods can float on their own, or a hand can enter naturally to support or lightly pinch them. The hand gives a sense of scale and touch without taking focus from the subject. Pick two or three lively colours from the original photo and print them on matte paper to make the layers read clearly.
+
+Copy this line:
+
+> Matte cream-white paper background, main subject made as a cut-paper collage, with fuzzy scissor-cut edges and slight colour misregistration, two or three lively colours from the original photo, floating on its own or lightly supported by a hand, small handmade lettering freely arranged or woven through the image.
+
+**When to use it:** Use this for everyday objects with clear outlines: a potted plant, a cup of coffee, an ice cream cone, or a bicycle.
+
+**Formerly:** Artist-Made Paper Object<br>**Keywords:** Handmade paper piece · Naive drawing · Cut-paper colour blocks · Risograph · Two or three spot colours · Optional hand
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 228 prompt.
 
-- **What it looks like:** Your subject is remade as a small handmade paper piece: naive drawing, cut-paper colour blocks, rough simple geometry and a few lines, facing you front-on. It can float on its own or be gently held or pinched by a hand that is there only to show its size. You can see matte paper, risograph or screen-print grain, slight misregistration and unevenly cut edges. There are only two or three bold spot colours taken from the photo, such as vermilion, cobalt, grass green, bright yellow or coral, on cream-white paper, in bright soft light with just a faint contact shadow. Text looks drawn, printed or pasted straight onto the paper: small, naive, unevenly spaced, sometimes tilted or curved.
-- **Keywords:** Handmade paper piece · Naive drawing · Cut-paper colour blocks · Risograph · Two or three spot colours · Optional hand
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
